@@ -13,34 +13,6 @@
     "title": "See similar homes",
     "url": "https://hotpads.com/portland-or"
   },
-  "48de3e21048f4320": {
-    "_via": "\"HotPads\" <searches@alerts.hotpads.com>",
-    "baths": null,
-    "beds": null,
-    "description": "",
-    "first_seen": "2026-11-22T09:27:51.341722+00:00",
-    "id": "48de3e21048f4320",
-    "location": "",
-    "price": null,
-    "source": "hotpads.com",
-    "sqft": null,
-    "title": "HotPads Android App",
-    "url": "https://hotpads.com/mobile-apps/android"
-  },
-  "4a5fffdb9ce10216": {
-    "_via": "\"HotPads\" <searches@alerts.hotpads.com>",
-    "baths": null,
-    "beds": null,
-    "description": "",
-    "first_seen": "2026-11-22T09:27:51.341760+00:00",
-    "id": "4a5fffdb9ce10216",
-    "location": "",
-    "price": null,
-    "source": "hotpads.com",
-    "sqft": null,
-    "title": "HotPads Apple App",
-    "url": "https://hotpads.com/mobile-apps/ios"
-  },
   "76bd377416e0ffed": {
     "_via": "\"HotPads\" <recommended-pads@alerts.hotpads.com>",
     "baths": null,
@@ -124,19 +96,5 @@
     "sqft": null,
     "title": "$1,714+/mo New! Total price 1 to 2 beds The Dylan 3883 S Moody Ave,  Portland, O",
     "url": "https://hotpads.com/the-dylan-portland-or-97239-249jsna/pad"
-  },
-  "d416c102d732ab29": {
-    "_via": "\"HotPads\" <searches@alerts.hotpads.com>",
-    "baths": null,
-    "beds": null,
-    "description": "Privacy policy",
-    "first_seen": "2026-11-22T09:27:51.341776+00:00",
-    "id": "d416c102d732ab29",
-    "location": "",
-    "price": null,
-    "source": "hotpads.com",
-    "sqft": null,
-    "title": "Privacy policy",
-    "url": "https://hotpads.com/r/338dp0uexe48r"
   }
 }
